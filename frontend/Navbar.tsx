@@ -21,6 +21,7 @@ type NavbarProps = {
   user: AuthUser | null;
   loggingOut: boolean;
   onHome: () => void;
+  onAdmin: () => void;
   onLogin: () => void;
   onTitanic: () => void;
   onTrainList: () => void;
@@ -77,6 +78,7 @@ export function Navbar({
   user,
   loggingOut,
   onHome,
+  onAdmin,
   onLogin,
   onTitanic,
   onTrainList,
@@ -258,7 +260,7 @@ export function Navbar({
         </div>
 
         <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-          <AppLauncher onFeatureWork={onFeatureWork} />
+          <AppLauncher onFeatureWork={onFeatureWork} onAdmin={user ? onAdmin : undefined} />
           <ThemeToggle />
           {user ? (
             <button

@@ -19,6 +19,7 @@ type LayoutProps = {
   loggingOut: boolean;
   userQuestions: Message[];
   onHome: () => void;
+  onAdmin: () => void;
   onLogin: () => void;
   onTitanic: () => void;
   onTrainList: () => void;
@@ -39,6 +40,7 @@ export function Layout({
   loggingOut,
   userQuestions,
   onHome,
+  onAdmin,
   onLogin,
   onTitanic,
   onTrainList,
@@ -105,6 +107,7 @@ export function Layout({
         user={user}
         loggingOut={loggingOut}
         onHome={onHome}
+        onAdmin={onAdmin}
         onLogin={onLogin}
         onTitanic={onTitanic}
         onTrainList={onTrainList}

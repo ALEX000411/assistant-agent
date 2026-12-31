@@ -61,6 +61,11 @@ function App() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
+  function openAdmin() {
+    setActivePage("admin");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
   function openLogin() {
     setLoginError(null);
     setActivePage("login");
@@ -153,6 +158,7 @@ function App() {
       loggingOut={loggingOut}
       userQuestions={userQuestions}
       onHome={openHome}
+      onAdmin={openAdmin}
       onLogin={openLogin}
       onTitanic={openTitanic}
       onTrainList={openTrainList}
